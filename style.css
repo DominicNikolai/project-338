@@ -19,6 +19,6 @@ h1 {
 	background: conic-gradient(from -90deg, red, yellow, lime, aqua, blue, magenta, red);
 	font-size: 2.5em;
 	text-transform: uppercase;
-   -webkit-background-clip: text;
+   background-clip: text;
    -webkit-text-fill-color: transparent;
 }
